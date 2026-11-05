@@ -29,7 +29,10 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": "",
+ "translation": {
+  "count": 331,
+  "note": "AI による現代語訳"
+ },
  "blocks": [
   {
    "id": "zkt-motozane-0001",
@@ -4713,7 +4716,7 @@
   "blocks": 331,
   "chars": 7806,
   "poems": 331,
-  "yaku": 0,
+  "yaku": 331,
   "editions": 1,
   "updated": "2026-11-05",
   "updated_at": "2026-11-05T03:18:46+09:00"
